@@ -1,4 +1,4 @@
-**#No dia 18/10/2018, durante a realização da Sprint,#**
+**#No dia 18/10/2018, durante a realização da Sprint,**
 
  foram discutidos os seguintes itens:
 
