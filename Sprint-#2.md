@@ -1,0 +1,1 @@
+Tarefa: Desenvolver uma lista de elementos para cada um dos componentes com o nome do componente, o que ele faz e onde é usado.
